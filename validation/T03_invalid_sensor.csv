@@ -1,0 +1,1 @@
+sample_id,timestamp,sensor,value,threshold,status\nSYNTH-01,2026-01-01T08:00:00Z,humidity,55,50,open\n

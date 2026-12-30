@@ -1,0 +1,9 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal practice data,24 records simulated,"RESULT: REJECTED
+Input file not found: input/practice-data.csv",FAIL,evidence/T01_normal.txt
+T02,Empty input,Reject empty dataset,"RESULT: REJECTED
+Input file not found: validation/T02_empty_input.csv",FAIL,evidence/T02_empty.txt
+T03,Unsupported sensor,Reject humidity,"RESULT: REJECTED
+Input file not found: validation/T03_invalid_sensor.csv",FAIL,evidence/T03_invalid.txt
+T04,Value equals threshold,NORMAL state,"RESULT: REJECTED
+Input file not found: validation/T04_equal_threshold.csv",FAIL,evidence/T04_boundary.txt

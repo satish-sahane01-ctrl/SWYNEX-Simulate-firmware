@@ -1,0 +1,1 @@
+sample_id,timestamp,sensor,value,threshold,status\nSYNTH-02,2026-01-01T08:00:00Z,voltage,50,50,open\n
